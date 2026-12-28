@@ -6,6 +6,8 @@ type: "posts"
 mins: 5
 ---
 
+<small>_If you want to comment on this post, you can do so on <a target="_blank" href="https://billyy.substack.com/p/psyd-year-one">substack</a>!._</small>
+
 At the end of my first year, I wrote a letter to my past self, titled <a target="_blank" href="https://billy.dev/posts/seeing-your-first-patient/">"So You're About To See Your First Patient"</a>. I'm proud of this post. However, this letter is largely warm as I was nearing the end of a challenging year and feeling grateful and proud, and it's not entirely representative of just how big of an experience first year was. E.g., not only career-switching, but career-switching into a field as strange and difficult as therapy.
 
 So I also wanted to write this post as a more detailed reflection.
@@ -25,9 +27,9 @@ After two years of being on sabbatical, starting my PsyD gave me the feeling tha
 
 ## It just keeps going
 
-Winter trimester was a brutal mix of painful classes (MCA and Statistics) and mind-blowing insights about clinical work. The classes sucked and I'm not going to devote more thought to them. The clinical insights, however, all felt like significant unlocks to how I work. They're just hard to put into words... so excuse me if I just dump a bunch of vague half-thoughts here.
+Winter trimester was a brutal mix of painful classes (MCA and Statistics, bleh) and mind-blowing insights about clinical work. The classes sucked and I'm not going to devote more thought to them. The clinical insights, however, all felt like significant unlocks to how I work. They're just hard to put into words... so excuse me if I just dump a bunch of vague half-thoughts here.
 
-**It really is that deep** -- The way that I would like to work involves: being aware of what I'm feeling, and seeing how it relates to the patient. A consequence of this is paying attention to any feelings I'm avoiding, suppressing, disowning, etc. There was a point with one of my patients where I was subtly distancing myself from them because I was annoyed with them and didn't want to feel annoyed with them. Eventually I realized this was happening, and this felt like discovering that the house I thought I knew inside out actually had another door in it, and that door led to a whole new set of rooms I wasn't familiar with. Which made me go _"oh f*ck I actually have to be really really honest with myself and feel my feelings"_. It really is that deep.
+**It really is that deep** -- The way that I would like to work involves: being aware of what I'm feeling, and seeing how it relates to the patient. A consequence of this is paying attention to any feelings I'm avoiding, suppressing, disowning, etc. There was a point with one of my patients where I was subtly distancing myself from them because I was annoyed with them and didn't want to feel annoyed with them. Eventually I realized this was happening, and this felt like discovering that the house I thought I knew inside out actually had another door in it, and that door led to a whole new set of rooms I wasn't familiar with. Which made me go, _"Oh f*ck I actually have to be really really honest with myself and feel my feelings"_. It really is that deep.
 
 **Taking walks is part of the work** -- Much of the therapy work happens outside of the therapy room. This is another thing you hear a lot in training, but no one tells you the actual implications of this on your life.
 

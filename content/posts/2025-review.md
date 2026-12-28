@@ -6,8 +6,7 @@ type: "posts"
 mins: 6
 ---
 
-<small>_See my review of 2024 <a target="_blank" href="https://billy.dev/posts/2024-review/">here</a>._</small>  
-<small>_If you want to comment on this post, you can do so on my <a target="_blank" href="https://billyy.substack.com/p/2025-year-in-review">x-post</a> on substack._</small>
+<small>_If you want to comment on this post, you can do so on my <a target="_blank" href="https://billyy.substack.com/p/2025-year-in-review">x-post</a> on substack. Also, you can see my review of 2024 <a target="_blank" href="https://billy.dev/posts/2024-review/">here</a>._</small>
 
 A lot happened this year!
 
@@ -17,11 +16,11 @@ This year felt like a 2-in-1 for me, with one chapter ending and another one beg
 
 ## Some reflections
 ### Early field notes
-Being fully immersed in grad school now, I am learning just how different the field of therapy is what I thought and what I was doing before, and what it is going to require of me. They say that you, the clinician, are the tool through which the therapy is conducted, thus it is important to understand yourself. Well, this goes waaay deeper than I initially thought, which I guess is why there's so much training.
+Being fully immersed in grad school now, I am learning just how different the field of therapy is from what I thought and what I was doing before, and what it is going to require of me. They say that you, the clinician, are the tool through which the therapy is conducted, thus it is important to understand yourself. Well, this goes waaay deeper than I initially thought, which I guess is why there's so much training.
 
 I also kind of got thrown into the deep end but with _some_ support structures, which is honestly how I prefer to learn. It's been a lot, but it really feels like there's no place I'd rather be right now. It's crazy how fun and engaging school and training can be when you're really into the subject.
 
-Introspection and deep, incisive honestly are important. So are compassion and humility.
+Introspection and deep incisive honestly are important. So are compassion and humility.
 
 Also, for some reason I have this recurring temptation to want to believe that all of my classmates, and other therapists in general, are similar to me in how we think and what we believe. But in fact every therapist is different! I suspect that there are more or less therapists of every personality type out there (except maybe enneagram type 7s), just with some more common shared tendencies to want to understand other people's perspectives. But there's still so much variety in what people believe, the angles they like to approach from, how sociable they are, etc.
 
